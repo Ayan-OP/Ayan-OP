@@ -1,66 +1,31 @@
-![Header](./assets/Make%20your%20README%20(1).png)
+![Hi! I am Ayan. AI Engineer](./assets/header-ai.png)
 
-<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayan-basak-491208222/) [![Gmail](https://img.shields.io/badge/gmail-%23EE0000.svg?&style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayaanbasak@gmail.com)
 
-[<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/ayan-basak-491208222/) [<img src = "https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white">](https://www.instagram.com/anibasakchowdhury/) [<img src="https://img.shields.io/badge/gmail-%23EE0000.svg?&style=for-the-badge&logo=gmail&logoColor=white">](mailto:ayaanbasak@gmail.com)  [<img src = "https://github.com/Ayan-OP/Ayan-OP/blob/main/assets/curriculum_1736183.png" height="33" width="33">](https://drive.google.com/file/d/1y6DqEAReliE23o7JfCVKWp9U8PE7l50k/view?usp=drive_link)
+## Hi, I'm Ayan 👋
 
+I build backend systems and AI products that run in production.
 
-<p>
+- 🚀 **Founding Engineer at [Aigenc.ai](https://aigenc.ai/)**, an AI platform that helps consumer brands analyze their Meta ads and create new ones. I work across the backend, AI agents and data pipelines.
+- 🧠 Built **Campaign Projects** (uploaded briefs, decks, audio and video become knowledge our LangGraph assistant follows in every chat), **MCP tools** that ground its answers in real brand data, and now **long-term memory** for the assistant.
+- 📏 I run **LLM evals** before every model change or new AI flow, using human-corrected data and blind LLM-as-judge comparisons.
+- 🎓 B.Tech from [MNNIT Allahabad](http://www.mnnit.ac.in/), 2025.
+- 💃 Fun fact: I'm a dancer by hobby.
 
-I'm a self-taught passionate Data Scientist from **INDIA**. I am in the learning phase though!
+## <img src="./assets/deadpool.png" height="28" width="28"> Projects
 
-**About me**
+| Project | What it is |
+|---|---|
+| **JewelPost** (private) | AI WhatsApp marketing tool for my family's jewellery shop. Gemini creates festival posters and captions, sent through the WhatsApp Cloud API. Reached ~1,500 customers across 13 campaigns; raised delivery from ~60% to 75–80%. |
+| [**NLP with Naruto**](https://github.com/Ayan-OP/NLP_with_Naruto) | Jutsu classification (DistilBERT), zero-shot theme extraction (BART), a character network (NER) and a Llama-powered Naruto chatbot, served in Gradio. |
+| [**Soccer Analytics**](https://github.com/Ayan-OP/Soccer-Analytics) | Player tracking, ball possession and camera-movement analysis of match footage with YOLOv8 and ByteTrack. |
+| [**Expensio**](https://github.com/ashuTew01/expensio) | Hack36 2024 top 5. Expense tracker that turns text or voice into categorized expenses with NLP. [Demo video](https://www.youtube.com/watch?v=XEhIceoMLqA) |
 
-<img align="right" alt="GIF" src="https://github.com/abhishek-choudharys/blender-projects/blob/main/Plexus/plexus.gif" width="350"/>
+<img src="./assets/jewelpost.png" width="600" alt="JewelPost: AI festival campaigns on WhatsApp">
 
-- <img src="https://github.com/Ayan-OP/Ayan-OP/blob/main/assets/download%20(1).png" height="20" width="20"> Final Year Grad at [MNNIT ALLAHABAD](http://www.mnnit.ac.in/)
+## Stack
 
-- ❤️ I love playing with **data** and have keen interest in **Data Science**.
+**AI:** LangGraph, LangChain, MCP (FastMCP), RAG, agent memory, knowledge graphs, Gemini, OpenAI, LLM evals, PyTorch
+**Backend:** Python, FastAPI, Celery, MongoDB, Neo4j, Redis, Docker, AWS
 
-- 🚀 Experience in Machine Learning, NLP and Data Analytics Tools like Tableau, SQL and Excel.
-
-- 🌱 I’m currently learning MLOPs, GenAI and AWS.
-
-- ⚡ Fun fact: I find a lot of similarity between **Data** and **Dance**. Maybe because I am a **dancer** by hobby 😂
-
-  <img align="center" src="https://github.com/Ayan-OP/Ayan-OP/blob/main/assets/Beautiful-Dance-Moves.jpg" height="200" width="200">
-
-<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
-</p>
-
-## Stuff I do/know 👨‍💻 🛠:
-
-[![My Skills](https://skillicons.dev/icons?i=py,sklearn,opencv,regex,flask,anaconda,docker,fastapi,tensorflow,matlab,mysql,postgres,git,cpp,c)](https://skillicons.dev)
-
-<img height="20" alt="microsoftSQL" src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white">  <img height="20" alt="excel" src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white">  <img height="20" alt="tableau" src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white">  <img height="20" alt="colab" src="https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&color=525252">  
-
-
-
-
-<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=Ayan-OP&show_icons=true&locale=en&layout=compact&theme=blue-green" alt="Ayan-OP" /></p>
-
-<p>&nbsp;<img align="center" src="https://leetcode-stats-inky.vercel.app/?username=ayaanbasak" alt="Ayan-OP" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Ayan-OP&show_icons=True&theme=blue-green" alt="Ayan-OP" />
-
-<!-- <img align="left" height="300" width="47%" alt="languages used" src="https://leetcode-stats-inky.vercel.app/?username=ayaanbasak"> 
-<p>&nbsp;<img align="" height="280" width="50%" alt="languages used" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayan-OP&theme=blue-green"></p>
-
-<p><img align="center" height="300" width="60%" alt="languages used" src="https://github-readme-streak-stats.herokuapp.com/?user=Ayan-OP&theme=blue-green"/></p> -->
-
-
-<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
-
-
-<h4><img src="https://github.com/Ayan-OP/Ayan-OP/blob/main/assets/deadpool.png" height="25" width="25"> Top Repositories</h4>
-
-
-<a href="https://github.com/Ayan-OP/Soccer-Analytics">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Ayan-OP&repo=Soccer-Analytics&theme=blue-green" />
-</a>
-<a href="https://github.com/Ayan-OP/DataScience_with_Naruto">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Ayan-OP&repo=DataScience_with_Naruto&theme=blue-green" />
-</a>
-
-<br />
-<br />
+[![Skills](https://skillicons.dev/icons?i=py,fastapi,mongodb,redis,docker,aws,pytorch,git,cpp)](https://skillicons.dev)
